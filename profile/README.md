@@ -1,4 +1,7 @@
-<img src="logo.svg" alt="Vylera logo" width="96">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="logo-dark.svg">
+  <img src="logo.svg" alt="Vylera logo" width="96">
+</picture>
 
 # Vylera
 
